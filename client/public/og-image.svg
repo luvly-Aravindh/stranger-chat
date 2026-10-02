@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0b0d14"/>
+  <circle cx="950" cy="120" r="260" fill="#8b5cf6" opacity="0.18"/>
+  <circle cx="200" cy="560" r="240" fill="#06b6d4" opacity="0.14"/>
+  <rect x="120" y="215" width="140" height="140" rx="36" fill="url(#g)"/>
+  <text x="300" y="300" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="700" fill="#ffffff">Stranger Chat</text>
+  <text x="304" y="370" font-family="Inter, Arial, sans-serif" font-size="40" fill="#a1a1aa">Talk to someone new. Completely anonymous.</text>
+</svg>

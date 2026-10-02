@@ -1,0 +1,23 @@
+# Render Blueprint for the Socket.IO backend (https://render.com/docs/blueprint-spec).
+# Render → New → Blueprint → select this repository. Secrets marked `sync: false`
+# are entered in the Render dashboard, never committed.
+services:
+  - type: web
+    name: stranger-chat-server
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: 'true'
+      - key: CLIENT_URL
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: ADMIN_API_KEY
+        sync: false

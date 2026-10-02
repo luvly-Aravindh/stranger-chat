@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist
+.vite
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Deployment tooling
+.vercel
+
+# Local AI tooling
+.claude/
